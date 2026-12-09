@@ -1,0 +1,83 @@
+*{
+  margin: 0px;
+}
+body{
+    background-color: rgb(243, 234, 219);
+}
+.navbar{
+    display: flex;
+     justify-content: space-between;
+    align-items: center;
+    padding:10px 5% ;
+    background-color: rgb(240, 225, 200) ;
+    box-shadow: black 0px 1px 15px;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    color: rgb(88, 46, 46);
+    font-size: 40px;
+    font-family: "Zeyada", cursive;
+    text-decoration: none;
+    gap: 10px;
+}
+.navlink{
+    display: flex;
+    list-style: none;
+    gap: 8px;
+    font-family: "Zeyada", cursive;
+    font-size: 20px;
+}
+.link{
+    text-decoration: none;
+    color: rgb(88, 46, 46) ;
+    font-weight: 700;
+}
+.link:hover{
+    color: black;
+}
+.hero{
+    margin:10px;
+    padding: 0px 5%;
+    height:100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    text-align: center;
+    padding-top:30px;
+    padding-right: 100px;
+    background: url(./images/Cheerful\ Barista\ Scene.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-sizing: border-box;
+
+}
+.hero h1{
+    color: rgb(25, 23, 23);
+    font-size: 50px;
+    font-family: "Smooch Sans", sans-serif;
+    margin-bottom: 5px;
+}
+.hero p{
+    color: rgb(25, 23, 23) ;
+    font-size: 20px;
+    font-family: "Smooch Sans", sans-serif;
+    margin-bottom: 5px;
+}
+.hero button{
+    padding: 10px 15px;
+    background-color:rgb(88, 46, 46) ;
+    color: white;
+    font-size: 15px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s;
+} 
+.hero button:hover{
+    background-color: bisque;
+    color: black;
+    transform: scale(1.1);
+}   
