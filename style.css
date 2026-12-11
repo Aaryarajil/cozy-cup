@@ -160,3 +160,34 @@ body{
 .aboutpara{
     font-size: 20px;
 }
+.allfooter{
+    height: 100px;
+    padding: 30px 5%;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    box-shadow: 0px 1px 15px;
+}
+.contacthead,.socialhead{
+    font-size: 20px;
+    font-family: "Zeyada", cursive;
+    color:  rgb(88, 46, 46);
+    
+}
+.number,.mail{
+    font-size: 15px;
+    font-family: "Zeyada", cursive;
+    color:  rgb(88, 46, 46);
+}
+.subscribe{
+    text-align: center;
+
+    
+}
+.socialmedia{
+    margin-left: auto;
+    margin-right: 0px;
+    text-align: right;
+    position: relative;
+    right: 20px;
+}
