@@ -20,7 +20,9 @@ body{
     font-family: "Zeyada", cursive;
     text-decoration: none;
     gap: 10px;
+   
 }
+
 .navlink{
     display: flex;
     list-style: none;
@@ -99,7 +101,7 @@ body{
     display: flex;
     gap: 20px;
     justify-content: center;
- 
+   
 }
 .card{
     background-color: white;
@@ -156,18 +158,24 @@ body{
 .abouthead{
     font-weight: 600;
     font-size: 50px;
+    color:  rgb(88, 46, 46);
 }
 .aboutpara{
     font-size: 20px;
+    color:  rgb(88, 46, 46);
 }
 .allfooter{
     height: 100px;
     padding: 30px 5%;
-    display: flex;
-    justify-content:space-between;
+    display:grid;
+    grid-template-columns: 1fr 2fr 1fr;
     align-items: center;
     box-shadow: 0px 1px 15px;
 }
+.contact{
+    text-align: left;
+}
+
 .contacthead,.socialhead{
     font-size: 20px;
     font-family: "Zeyada", cursive;
@@ -181,9 +189,23 @@ body{
 }
 .subscribe{
     text-align: center;
-
+    font-family: "Cinzel", serif;
+    color:  rgb(88, 46, 46);
     
 }
+.subscribe input{
+    width: 150px;
+}
+.subscribe button{
+    background-color:rgb(88, 46, 46) ;
+    color:white;
+    padding: 3px 5px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+   
+}
+
 .socialmedia{
     margin-left: auto;
     margin-right: 0px;
@@ -191,3 +213,18 @@ body{
     position: relative;
     right: 20px;
 }
+.socialicon{
+    margin-top: 5px;
+}
+.iconlink{
+    color: rgb(88, 46, 46) ;
+}
+.footer{
+    background-color:bisque ;
+    color:  rgb(88, 46, 46) ;
+    text-align: center;
+    font-family: "Zeyada", cursive;
+    padding:5px;
+}
+
+/* Responsive */
