@@ -16,13 +16,23 @@ body{
     display: flex;
     align-items: center;
     color: rgb(88, 46, 46);
-    font-size: 40px;
+    font-size: 20px;
     font-family: "Zeyada", cursive;
     text-decoration: none;
     gap: 10px;
    
 }
-
+#check{
+    display: none;
+}
+.icons{
+   font-size: 20px; 
+   cursor: pointer;
+   position: absolute;
+   right: 1%;
+   display: none;
+   color: rgb(88, 46, 46);
+}
 .navlink{
     display: flex;
     list-style: none;
@@ -53,7 +63,7 @@ body{
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    box-sizing: border-box;
+    box-sizing: border-box;    
 
 }
 .hero h1{
@@ -61,12 +71,14 @@ body{
     font-size: 50px;
     font-family: "Smooch Sans", sans-serif;
     margin-bottom: 5px;
+    animation: MoveIn 1s ease-in;
 }
 .hero p{
     color: rgb(25, 23, 23) ;
     font-size: 20px;
     font-family: "Smooch Sans", sans-serif;
     margin-bottom: 5px;
+    animation: MoveIn 1s ease-in;
 }
 .hero button{
     padding: 10px 15px;
@@ -77,6 +89,7 @@ body{
     border: none;
     cursor: pointer;
     transition: 0.5s;
+    animation: MoveIn 1s ease-in;
 } 
 .hero button:hover{
     background-color: bisque;
@@ -101,6 +114,7 @@ body{
     display: flex;
     gap: 20px;
     justify-content: center;
+    flex-wrap: wrap;
    
 }
 .card{
@@ -111,8 +125,8 @@ body{
     box-shadow: rgb(88, 46, 46)  0px 0px 5px;
 }
 .card:hover{
-    transition: 1s;
     transform: translateY(-30px);
+     transition: 1s;
 }    
 .coffee{
     width: 100%;
@@ -226,5 +240,78 @@ body{
     font-family: "Zeyada", cursive;
     padding:5px;
 }
+html{
+    scroll-behavior: smooth;
+}
+/* animation */
+@keyframes MoveIn{
+    0%{
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
 
 /* Responsive */
+@media(max-width:768px){
+    .brand{
+        font-size: 15px;
+    }
+    .icons{
+        display: flex;
+    }
+    #cancelicon{
+        display: none;
+    }
+    #check:checked~.icons #menuicon{
+        display: none;
+    }
+    #check:checked~.icons #cancelicon{
+        display: flex;
+    }
+    .navlink{
+        display: none;
+        position: absolute;
+        top:10% ;
+        left:0px ;
+        width: 100%;
+        background-color: rgba(0,0,0,0.2 );
+    }
+    .links{
+        text-align: center;
+    }
+    .link{
+       color: white;
+    }
+    #check:checked~.navlink{
+        display: block;
+    }
+    .hero{
+       display: flex;
+       flex-direction: column;
+       justify-content: center;
+       text-align: center;
+    }
+    .about{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .allfooter{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        height: fit-content;
+    }
+    .socialmedia{
+        width: 100%;
+        margin: 0px;
+        position: static;
+        right: auto;
+        text-align: center;
+    }
+}
